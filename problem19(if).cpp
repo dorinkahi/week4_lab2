@@ -5,7 +5,7 @@ int main() {
     cin >> a;
     int code;
     if (a < 0 || a == 0) {
-        code =0;
+        cout << "invalid input" << endl;
 
 
     }else if (a < 2) {
